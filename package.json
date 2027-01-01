@@ -1,0 +1,30 @@
+{
+  "name": "ai-cost-guard",
+  "version": "0.1.0",
+  "description": "Local persistent spending reservations and duplicate-call protection for AI API integrations",
+  "type": "module",
+  "exports": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "files": [
+    "src",
+    "README.md",
+    "README.ru.md",
+    "LICENSE",
+    "SECURITY.md",
+    "CHANGELOG.md",
+    "examples",
+    "docs/design.md"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "demo": "node examples/mock-provider.js"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/studiaf6-a11y/ai-cost-guard.git"
+  }
+}
